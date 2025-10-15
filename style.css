@@ -1,0 +1,394 @@
+:root {
+  --primary: #1e88e5;
+  --accent: #ffb300;
+  --secondary: #43a047;
+  --background: #f5f8fa;
+  --section-bg: #ffffff;
+  --text-dark: #222;
+  --text-light: #fff;
+  --shadow: 0 2px 8px rgba(30, 136, 229, 0.07);
+  --radius: 0.7rem;
+  --transition: 0.2s cubic-bezier(.4,0,.2,1);
+  --font-main: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  --font-heading: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--background);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--primary);
+  color: var(--text-light);
+  box-shadow: var(--shadow);
+  padding: 1.2rem 0 0.8rem 0;
+  position: relative;
+}
+
+.site-name {
+  font-family: var(--font-heading);
+  font-size: 2.1rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
+}
+
+.nav-toggle {
+  display: none;
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 0.3rem;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links li {
+  display: flex;
+}
+
+nav a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.08rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  transition: background var(--transition), color var(--transition);
+  touch-action: manipulation;
+}
+
+nav a:hover, nav a:focus {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.hero {
+  background: linear-gradient(90deg, var(--primary) 65%, var(--secondary) 100%);
+  color: var(--text-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 1.35rem;
+  margin-bottom: 2rem;
+}
+
+.cta-btn {
+  background: var(--accent);
+  color: var(--text-dark);
+  border: none;
+  border-radius: 2rem;
+  padding: 1rem 2.3rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 2px 10px rgba(255,179,0,0.1);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+  touch-action: manipulation;
+}
+
+.cta-btn:hover, .cta-btn:focus {
+  background: var(--secondary);
+  color: var(--text-light);
+  transform: scale(1.04);
+}
+
+section {
+  margin-bottom: 2.7rem;
+  background: var(--section-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem 1rem;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  font-size: 2.1rem;
+  text-align: center;
+  margin-bottom: 1.3rem;
+  font-weight: 700;
+}
+
+.benefits-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 830px;
+}
+
+.benefits-list li {
+  background: var(--background);
+  padding: 1.1rem 0.9rem;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 6px rgba(67,160,71,0.07);
+  flex: 1 1 220px;
+  min-width: 210px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.07rem;
+  transition: box-shadow var(--transition), background var(--transition);
+}
+.benefits-list li:hover {
+  background: var(--accent);
+  color: var(--primary);
+  box-shadow: 0 2px 12px rgba(255,179,0,0.16);
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 1.2rem;
+  margin: 0 auto;
+  max-width: 830px;
+}
+
+.course-card {
+  background: var(--background);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.2rem 1rem;
+  text-align: left;
+  transition: box-shadow var(--transition), background var(--transition);
+  border-left: 6px solid var(--accent);
+}
+.course-card h3 {
+  color: var(--secondary);
+  margin-bottom: 0.6rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.course-card:hover {
+  background: var(--accent);
+  color: var(--primary);
+  box-shadow: 0 4px 14px rgba(255,179,0,0.19);
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 1.2rem;
+  margin: 0 auto;
+  max-width: 830px;
+}
+
+.testimonial-card {
+  background: var(--background);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem 1rem 1.4rem 1rem;
+  font-style: italic;
+  position: relative;
+  border-left: 5px solid var(--primary);
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+.testimonial-card::before {
+  content: "“";
+  color: var(--accent);
+  font-size: 2.2rem;
+  position: absolute;
+  left: 1rem;
+  top: 0.5rem;
+  font-family: serif;
+}
+.testimonial-author {
+  display: block;
+  margin-top: 1.2rem;
+  font-weight: bold;
+  color: var(--secondary);
+  font-style: normal;
+}
+
+footer {
+  background: var(--primary);
+  color: var(--text-light);
+  padding: 2rem 1rem;
+  text-align: center;
+  margin-top: 3rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+  box-shadow: var(--shadow);
+}
+
+.footer-content {
+  max-width: 830px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.3rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.social-links a {
+  color: var(--accent);
+  background: var(--section-bg);
+  border-radius: 50%;
+  display: inline-block;
+  width: 2.2rem;
+  height: 2.2rem;
+  text-align: center;
+  line-height: 2.2rem;
+  font-size: 1.4rem;
+  box-shadow: 0 1px 6px rgba(255,179,0,0.13);
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.social-links a:hover, .social-links a:focus {
+  background: var(--secondary);
+  color: var(--text-light);
+  transform: scale(1.09) rotate(-6deg);
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  main {
+    max-width: 96vw;
+    padding: 1.3rem 1vw;
+  }
+  .benefits-list, .courses, .testimonials, .footer-content {
+    max-width: 100%;
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+  .benefits-list, .courses, .testimonials, .footer-content {
+    max-width: 100%;
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 1rem 0 0.5rem 0;
+  }
+  .site-name {
+    font-size: 1.4rem;
+    margin-bottom: 0.2rem;
+  }
+  .nav-toggle {
+    display: block;
+  }
+  nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--primary);
+    width: 200px;
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: var(--shadow);
+    display: none;
+    margin-bottom: 0;
+    padding: 0.5rem 0;
+    transition: display var(--transition);
+    z-index: 99;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links li {
+    width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  nav a {
+    padding: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1.1rem;
+    text-align: left;
+    border-radius: 0;
+  }
+  .cta-btn {
+    padding: 1rem 1.2rem;
+    font-size: 1.1rem;
+    min-width: 80vw;
+    margin: 0.5rem auto;
+    display: block;
+  }
+  section {
+    padding: 1.2rem 0.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 1.5rem 0.2rem 1rem 0.2rem;
+  }
+  .hero h1 {
+    font-size: 1.1rem;
+  }
+  .cta-btn {
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    min-width: 90vw;
+  }
+  section {
+    padding: 0.7rem 0.1rem;
+  }
+}
